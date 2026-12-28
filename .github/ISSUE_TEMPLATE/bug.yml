@@ -1,0 +1,51 @@
+name: Bug
+description: The skill does something differently from what it describes.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug. You can write in English or German.
+
+        **This page is public.** Please remove names, company details and other private content from your context files before you paste anything.
+  - type: textarea
+    id: situation
+    attributes:
+      label: Situation
+      description: What did you do, and at which step did the problem appear?
+      placeholder: I asked the skill to create a working style file and chose two building blocks.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+      description: What should have happened?
+      placeholder: Both building blocks are in the file.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual
+      description: What happened instead?
+      placeholder: Only the first building block is in the file.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: Why is this a problem for you?
+      placeholder: I have to add the missing rules by hand.
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: You find it at the end of the file SKILL.md.
+      placeholder: v3.3.0
+    validations:
+      required: false

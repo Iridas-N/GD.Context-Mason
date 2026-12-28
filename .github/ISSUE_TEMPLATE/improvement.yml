@@ -1,0 +1,27 @@
+name: Improvement
+description: An idea for a new feature or for something that could work better.
+title: "[Improvement] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your idea. You can write in English or German.
+
+        **This page is public.** Please leave out names, company details and other private content.
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like?
+      description: Describe what you want to be able to do. A solution is not needed.
+      placeholder: I want to choose several personas and compare them before I decide.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: What would it make easier or better for you?
+      placeholder: I often notice only in use that another persona would have fitted better.
+    validations:
+      required: true
