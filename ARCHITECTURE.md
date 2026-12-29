@@ -2,7 +2,7 @@
 
 ## Overview
 
-GD.Context-Mason guides a user through creating, maintaining and reviewing the three files that give an AI its working context: `context_organization.md`, `context_project.md` and `working_style.md`. This document describes how the skill is built and what each file is for. It is based on version v5.2.0.
+GD.Context-Mason guides a user through creating, maintaining and reviewing the three files that give an AI its working context: `context_organization.md`, `context_project.md` and `working_style.md`. This document describes how the skill is built and what each file is for. It is based on version v5.2.1.
 
 The skill separates three kinds of files:
 
@@ -72,7 +72,7 @@ gd-context-mason/
 | `structure-working-style.md` | Chapters of the working style file and how its content is put together. | Style author, review, maintenance |
 | `persona-framework.md` | The five dimensions and the form of a persona. | Persona agent, review |
 | `section-blocks.md` | How a library of rules is written, which categories exist, and how chosen elements are added to a file. | Style author, review, maintenance |
-| `project-storage.md` | Where the three files are stored, how existing files are found and offered for an update, and the text of the project instruction in German and English. | All authors, and `SKILL.md` at the end of a setup |
+| `project-storage.md` | Where the three files are stored, how existing files are found and offered for an update, the text of the project instruction in German and English, and how it is added to the project. | All authors, and `SKILL.md` at the end of a setup |
 | `skill-package.md` | What counts as new in a run, the offer of a new skill package at the end of a run, how chosen entries are filed, and how the package is built and delivered. | `SKILL.md` at the end of a run, and the agent files that note new entries |
 
 ## Extendable Files
@@ -144,7 +144,7 @@ At the end of a run, the skill offers once to put what was newly developed or tr
 4. The working style file comes last. Its author hands the persona over to `persona-agent.md`.
 5. `review-agent.md` checks each file directly after it is created, and the complete set at the end.
 6. The review passes findings to `maintenance-agent.md`, which repairs them and returns the file for a new check. After three rounds per file the loop ends.
-7. In a project with a coordinator, the skill closes with the project instruction from `project-storage.md`.
+7. In a project with a coordinator, the skill shows the project instruction from `project-storage.md` and has it added to the project after the user's approval.
 8. If something was newly developed or translated in the run, the closing message ends with the offer of a new skill package from `skill-package.md`.
 
 Every handover stays in the conversation with the user: the named agent file is read and its steps are carried out there. One file including its review is one step, and the next file starts only after the user's go-ahead. A user can also create, refresh, review or repair a single file. Only the agent file concerned is then read.
@@ -163,5 +163,6 @@ These rules apply to every change to the skill:
 - The three context files describe the current reality only. Nothing is written into them about missing or planned content, and what a review finds is named in the conversation only.
 - A rule is defined in one reference file only. Other files refer to it.
 - No existing context file is overwritten without the user's consent.
+- Existing project instructions are never replaced or changed. The skill only adds to them.
 - The skill never changes the installed skill. New profiles reach it only through a package that the user uploads.
 - Profiles with `private: true` are removed before publication. The skill sets this field only on explicit request.

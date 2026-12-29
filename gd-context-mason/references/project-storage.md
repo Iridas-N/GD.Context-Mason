@@ -70,24 +70,37 @@ overwritten and the new file is output as in step 3.
 
 ## The project instruction  [Low freedom]
 
-**When.** Supply it in a project with a coordinator, once all three files are complete and
+**When.** Add it in a project with a coordinator, once all three files are complete and
 stored: at the end of a whole-project run, or of the single-file run that completes the
-set. Supply it also whenever the user asks for the project instruction in such a project.
-In a classic project or without a project, no instruction is supplied; if the user asks
+set. Add it also whenever the user asks for the project instruction in such a project.
+In a classic project or without a project, no instruction is added; if the user asks
 for one there, say that it only exists for projects with a coordinator.
 
-**What.** Output the text below in the language of the context files, in a block that can
-be copied, together with this explanation in the user's language:
+**Only ever add.** The text below is appended to the end of the project instruction.
+Whatever already stands there stays word for word: nothing is replaced, changed, moved, or
+removed.
+
+**How.**
+
+1. Show the text in the language of the context files and ask whether it may be added to
+   the project instruction. Say that the existing instruction stays unchanged. This is one
+   message with one question; wait for the answer.
+2. After the approval, have the coordinator append it: pass on the exact text and the
+   user's approval, with the request to only add it. If you are the coordinator yourself,
+   append it yourself.
+3. Once it is added, say so, and that it takes effect in new threads only. Threads already
+   running do not receive it. Never claim that it is added before that is confirmed.
+
+**If it cannot be added,** say so and output the text in a block that can be copied,
+together with this explanation in the user's language:
 
 1. Insert it under Project settings > General > Project instructions.
 2. Add it to an existing instruction; do not replace that instruction.
 3. It takes effect in new threads only. Threads already running do not receive it.
 4. Link: https://code.claude.com/docs/en/claude-projects
 
-The skill does not enter the instruction into the project settings; the user does.
-
-**The text is a verbatim product**, like the profiles: it is output word for word and never
-reworded. That is why the German version stands in this otherwise English file. For context
+**The text is a verbatim product**, like the profiles: it is shown and added word for word and
+never reworded. That is why the German version stands in this otherwise English file. For context
 files in another language, output a faithful translation; paths and filenames stay
 unchanged.
 
@@ -114,16 +127,18 @@ Coordinator: pass on the user's request unchanged and add no work steps of your 
 **Other location.** If the files were updated at another location (Storing a file, step 1),
 replace the path in the text by that location. Nothing else in the text changes.
 
-✅ Correct: German context files in `/mnt/project-files/project_context/` → the German text, unchanged, in a copyable block, followed by the four points of the explanation.
-❌ Wrong: "Replace your project instruction with this text."
-❌ Wrong: outputting the instruction in a classic project because all three files exist.
+✅ Correct: "So that every new thread reads the three files, I would add this text to the project instruction: … What already stands there stays unchanged. Shall I add it?" After the approval, the text is appended.
+✅ Correct: adding fails → "I could not add the text. Please insert it yourself: …", with the text in a copyable block and the four points of the explanation.
+❌ Wrong: replacing, shortening, or rewording an existing project instruction so that the text fits in.
+❌ Wrong: only outputting the text and leaving it to the user, although it can be added.
+❌ Wrong: adding the instruction in a classic project because all three files exist.
 
 ---
 
 ## Fallback  [Low freedom]
 
 - The kind of project cannot be recognised, or there is no project: do not guess a path.
-  Output the file with instructions (Storing a file, step 3) and supply no project
+  Output the file with instructions (Storing a file, step 3) and add no project
   instruction.
 - A storing attempt fails: say so, name what failed, and output the file with instructions.
   Never claim that a file is stored when it is not.

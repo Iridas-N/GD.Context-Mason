@@ -2,6 +2,11 @@
 
 All notable changes to this skill. Format: Keep a Changelog. Versions: Major.Minor.Patch.
 
+## [5.2.1] — 2026-12-29
+
+### Fixed
+- In a project with a coordinator, the skill now adds the text that makes every new thread read the three context files to the project instructions itself, once the user has approved it. Before, it only showed the text and left inserting it to the user. The text is only ever added: existing project instructions stay unchanged. If it cannot be added, the user receives the text with instructions as before.
+
 ## [5.2.0] — 2026-12-29
 
 ### Added

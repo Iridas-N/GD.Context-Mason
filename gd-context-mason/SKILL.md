@@ -26,8 +26,8 @@ only give that work its context); storing a person's whole working_style in the 
 (reuse runs through uploading an existing working_style); changing the installed skill or
 its profile stores (a new or translated organisation profile, persona, or rule reaches the
 skill only through a new package that the user chooses and installs, see
-`references/skill-package.md`); uploading that package (the user does this); entering the
-project instruction into the project settings (the user does this).
+`references/skill-package.md`); uploading that package (the user does this); replacing or
+changing what already stands in the project instruction (the skill only adds to it).
 
 ---
 
@@ -52,7 +52,7 @@ explicitly asks for it.
   | Working style | One of: persona, one category of elements, placement, free text |
   | Guided persona build | One dimension, then the complete persona for approval |
   | Translation of a persona or of elements | The choice in the source language; then the translation for approval |
-  | Closing of a run | The collection check; what it has to ask comes first, one question per message. Then the project instruction where one is supplied, with the offer of a new package as the only question |
+  | Closing of a run | The collection check; what it has to ask comes first, one question per message. Then the approval of the project instruction where one is added; then the offer of a new package |
   | Package | One assignment step per message; then the delivery |
 
   Where no step is named, one section or one decision counts as one step. The
@@ -141,15 +141,16 @@ its review is one step; after it, stop and ask for the user's go-ahead before th
    of steps 5 and 6 follows in the same message; otherwise it follows after the user's
    answers.
 5. **Project instruction** — once all three files are complete and stored, read
-   `references/project-storage.md` → The project instruction and supply the instruction
-   where that reference says so (a project with a coordinator only). It is the closing
-   message of the run, after the collection check and its open findings are settled.
+   `references/project-storage.md` → The project instruction and add the instruction
+   where that reference says so (a project with a coordinator only). It follows after the
+   collection check and its open findings are settled, and is added only after the user's
+   approval.
 6. **Offer of a new package** — closes every run in which something was newly developed or
    translated, or in which the user explicitly asked for a package: read
    `references/skill-package.md` and carry it out yourself. One offer for everything,
    once, after all files of the run are written and checked. It stands at the
    end of the closing message, as that message's only question: after the project
-   instruction where one is supplied, otherwise after the last check. If that message
+   instruction is settled where one is added, otherwise after the last check. If that message
    already has to ask something else, the offer follows in the next message, after the
    answer. If the list is empty, there is no offer and nothing is said about it.
 
@@ -230,7 +231,7 @@ working_style refresh draws on files that are no longer waiting for their own re
 ✅ Correct: "Your existing files are in different languages. Which language should your working style be in? Personas and rules and methods exist in German and English. In another language I can translate what you choose from them, or we build the persona together." (working_style run, existing files differ in language)
 ✅ Correct: "Your existing organisation and project files are German, so I'll write the working style in German too — agreed?" (partial run, derived language confirmed)
 ✅ Correct: "You asked for French. Your existing files are German, so the set would mix languages, which the quality check then reports as a finding. There are no French personas or rules either; I can translate those you choose, or we build the persona together. Continue in French?" (partial run, requested language differs from existing files)
-✅ Correct: "Here is the project instruction: … New in this run: 1. persona 'Editor' 2. rule 'Meeting minutes'. Which of them shall I put into a new .skill, so that you can use them in other projects?" (closing message, the offer is its only question)
+✅ Correct: "The text is added to the project instruction and takes effect in new threads only. New in this run: 1. persona 'Editor' 2. rule 'Meeting minutes'. Which of them shall I put into a new .skill, so that you can use them in other projects?" (closing message, the offer is its only question)
 ❌ Wrong: writing a file without reading its author's agent file; starting the next file without the user's go-ahead; in the whole-project flow, starting with working_style before the organisation exists; letting the first profile the user picks decide the language; counting an example profile as an available profile; naming profile languages from filenames or from memory; or offering a new package while files of the run are still open.
 
 **No silent fallback:** if a handover cannot be completed (an agent file cannot be read),
@@ -254,7 +255,7 @@ Identify the user's intent and read the matching agent file immediately.
 | Review a file or the set / quality check | `agents/review-agent.md` (F4) |
 | Repair a finding / tidy up / re-file / change single entries of an existing file | `agents/maintenance-agent.md` (F5) — a repair normally via F4 |
 | Check the profile stores / library check | `agents/review-agent.md` (F4) — store check |
-| Supply the project instruction / "which instruction makes threads read the files?" | `references/project-storage.md` → The project instruction |
+| Add the project instruction / "which instruction makes threads read the files?" | `references/project-storage.md` → The project instruction |
 | A new package / "put my persona, my rules, or my organisation profile into a new skill file" | `references/skill-package.md` — at the end of the run; the request counts as acceptance for the entries named |
 
 **Handover rules (apply to every handover in this skill):**
@@ -414,4 +415,4 @@ Last optimised with **GD.AI-Forge v3.0.0**
 
 ## Version
 
-v5.2.0
+v5.2.1
