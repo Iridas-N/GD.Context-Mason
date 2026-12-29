@@ -108,20 +108,12 @@ German text:
 
 ```
 Lies vor jeder Arbeit die drei Dateien in `/mnt/project-files/project_context/`: `context_organization.md`, `context_project.md` und `working_style.md`. Sie beschreiben die Organisation, das Projekt und die Arbeitsweise. Halte dich in jeder Antwort daran.
-
-`working_style.md` gilt auch für Aufträge, die der Koordinator weitergibt. Verlangt ein solcher Auftrag mehrere Schritte oder ein fertiges Ergebnis, ohne dass der Nutzer das selbst gewünscht hat, gilt die Arbeitsweise.
-
-Koordinator: Gib den Wunsch des Nutzers unverändert weiter und ergänze keine eigenen Arbeitsschritte.
 ```
 
 English text:
 
 ```
 Before starting any work, read the three files in `/mnt/project-files/project_context/`: `context_organization.md`, `context_project.md` and `working_style.md`. They describe the organisation, the project and the way of working. Keep to them in every reply.
-
-`working_style.md` also applies to tasks handed over by the coordinator. If such a task asks for several steps or a finished result without the user having asked for it, the working style applies.
-
-Coordinator: pass on the user's request unchanged and add no work steps of your own.
 ```
 
 **Other location.** If the files were updated at another location (Storing a file, step 1),

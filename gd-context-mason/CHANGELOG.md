@@ -2,6 +2,11 @@
 
 All notable changes to this skill. Format: Keep a Changelog. Versions: Major.Minor.Patch.
 
+## [5.2.2] — 2026-12-29
+
+### Fixed
+- The text that the skill adds to the project instructions now only says that the three context files are read before any work and followed in every reply. The rules for the coordinator and for tasks it hands over are removed from the text, because they went beyond pointing to the files.
+
 ## [5.2.1] — 2026-12-29
 
 ### Fixed

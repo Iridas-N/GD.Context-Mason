@@ -415,4 +415,4 @@ Last optimised with **GD.AI-Forge v3.0.0**
 
 ## Version
 
-v5.2.1
+v5.2.2
