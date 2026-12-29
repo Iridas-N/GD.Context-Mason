@@ -64,7 +64,7 @@ There are two ways to get your organisation file:
 
 ### Projects with a coordinator
 
-In these projects, the skill gives you a short instruction at the end. Copy it into the project instructions yourself, because the skill cannot change them. Every new thread then reads the three files.
+In these projects, the skill shows you a short text at the end and, once you approve it, has it added to your project instructions. What already stands there stays unchanged. Every new thread then reads the three files.
 
 ## Documentation
 
