@@ -99,4 +99,6 @@ Report a bug or suggest an improvement through the [issue forms](https://github.
 
 GD.Context-Mason is licensed under the [Apache License 2.0](LICENSE). You may use, change and share it, also commercially, as long as you keep the author's [notice](NOTICE).
 
+The context files you create with the skill are yours. You may use and share them without the notice, even if they contain personas or rules from the skill.
+
 Copyright 2026 Steffen Eisenmann
