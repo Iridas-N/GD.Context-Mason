@@ -11,6 +11,22 @@ Claude skill that gives your projects a solid context, so you don't have to expl
 
 Both packages contain the same skill. They differ in the language of the personas and rules, so install only one of them.
 
+## How it works
+
+Without context, every chat starts from zero: who you are, what the project is about, how you like to work. GD.Context-Mason puts these answers into three files, one for each question.
+
+| File | Answers | So you no longer have to explain |
+|---|---|---|
+| `context_organization.md` | Where do I work? | your organisation, its terms, contacts, language and tools |
+| `context_project.md` | What is this about? | your role, the goal, the scope, the rules and the sources of the project |
+| `working_style.md` | How do we work together? | how Claude should think, behave and write |
+
+The files are stored in your Claude project, so new chats can start from them.
+
+**Why three files and not one?** Because they change at different times. The organisation file fits every project in the same organisation, and the working style goes with you. Only the project file is new each time.
+
+You don't write the files yourself. The skill asks one question at a time, makes proposals and shows you every section before it is saved. At the end it checks that the three files fit together.
+
 ## Documentation
 
 - [Architecture](ARCHITECTURE.md): how the skill is built and what each file is for
