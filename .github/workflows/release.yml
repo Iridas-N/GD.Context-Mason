@@ -3,7 +3,7 @@ name: Build release
 on:
   push:
     branches: [main]
-    paths: ["gd-context-mason/**"]
+    paths: ["gd-context-mason/**", "NOTICE", "LICENSE"]
 
 permissions:
   contents: write
