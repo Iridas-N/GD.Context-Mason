@@ -66,6 +66,27 @@ There are two ways to get your organisation file:
 
 In these projects, the skill shows you a short text at the end and, once you approve it, has it added to your project instructions. What already stands there stays unchanged. Every new thread then reads the three files.
 
+## Personas and rules
+
+The skill comes with ready-made building blocks for your working style. You choose what suits you, and each text goes into your file word for word.
+
+**A persona** describes the role Claude takes towards you:
+
+| Persona | What it does |
+|---|---|
+| Chief of Staff | Prepares documents so that decision-makers can discuss and decide |
+| Game Designer | Helps turn an idea into a workable game concept |
+| Loremaster | Keeps an invented world coherent as it grows |
+| Management Consultant | Tests claims and puts worked-out proposals on the table |
+| Product Owner | Turns expectations into ordered requirements from the customer's view |
+| Video Producer | Keeps video production running from the idea to publication |
+
+**Rules** come in six categories: Collaboration, Quality, Methods, Committee Documents, Language and Writing, and Tools.
+
+**Your own personas and rules:** If nothing fits, the skill develops them with you. As with your organisation, you can put them into a new skill package at the end and use them in every project.
+
+Do you have a persona or a rule that would help others too? Suggest it through the [issue forms](https://github.com/Iridas-N/GD.Context-Mason/issues/new/choose).
+
 ## Documentation
 
 - [Architecture](ARCHITECTURE.md): How the skill is built and what each file is for
