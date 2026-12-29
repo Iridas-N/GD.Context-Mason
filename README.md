@@ -13,7 +13,7 @@ Both packages contain the same skill. They differ in the language of the persona
 
 ## How it works
 
-Without context, every chat starts from zero: who you are, what the project is about, how you like to work. GD.Context-Mason puts these answers into three files, one for each question.
+Without context, every chat starts from zero: Who you are, what the project is about, how you like to work. GD.Context-Mason puts these answers into three files, one for each question.
 
 | File | Answers | So you no longer have to explain |
 |---|---|---|
@@ -33,15 +33,42 @@ You don't write the files yourself. The skill asks one question at a time, makes
 2. In Claude, turn on code execution and file creation under Settings > Capabilities.
 3. Open Plugins in the sidebar, click "Add", then "Upload plugin", and choose the downloaded file.
 
-**On a team account:** we recommend that an admin installs the skill under Organization settings > Plugins & skills and makes it available there. Everyone in the team can then use it. If the admin allows it, you can also install it yourself as described above, but then only your own account has it.
+**On a team account:** We recommend that an admin installs the skill under Organization settings > Plugins & skills and makes it available there. Everyone in the team can then use it. If the admin allows it, you can also install it yourself as described above, but then only your own account has it.
 
 Menus can change. The help pages for [single users](https://support.claude.com/en/articles/12512180-use-skills-in-claude) and [teams](https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization) are up to date.
 
-**Updating:** download the new package and upload it the same way.
+**Updating:** Download the new package and upload it the same way.
+
+## First steps
+
+Open a chat in the Claude project you want to set up and write, for example:
+
+> Create the context files for this project with GD.Context-Mason. It is about introducing a new booking system in our company.
+
+The more you say at the start, the less the skill has to ask. It then takes you through these steps:
+
+1. **Language:** You choose the language of the files.
+2. **Organisation:** You describe your organisation, see below.
+3. **Project:** The skill takes over what it already knows and asks only for the rest.
+4. **Working style:** You choose a persona for Claude and the rules that suit you.
+5. **Check:** The skill checks that the three files fit together.
+
+You can stop after any file and continue later. You can also ask for a single file, or have existing files checked or updated.
+
+### Your organisation: Describe it once
+
+There are two ways to get your organisation file:
+
+- **Let Claude fill it in and update the skill (recommended).** You name sources such as your company's website, and the skill works out the file with you, chapter by chapter. At the end it offers a new skill package that contains your organisation. Install it like the first one. From then on, every new project can simply take the file over, and in a team everyone can use it.
+- **Fill it in yourself.** Write `context_organization.md` on your own and add it to your project. The [example](gd-context-mason/profiles-org/example-bikes-en.md) shows what it looks like. The skill can check it for you.
+
+### Projects with a coordinator
+
+In these projects, the skill gives you a short instruction at the end. Copy it into the project instructions yourself, because the skill cannot change them. Every new thread then reads the three files.
 
 ## Documentation
 
-- [Architecture](ARCHITECTURE.md): how the skill is built and what each file is for
+- [Architecture](ARCHITECTURE.md): How the skill is built and what each file is for
 
 ## Feedback
 
