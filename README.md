@@ -2,8 +2,6 @@
 
 Claude skill that gives your projects a solid context, so you don't have to explain yourself in every chat.
 
-> **Status:** The first public release is in preparation. The downloads work as soon as it is published.
-
 ## Download
 
 - [English](https://github.com/Iridas-N/GD.Context-Mason/releases/latest/download/gd-context-mason-en.skill)
