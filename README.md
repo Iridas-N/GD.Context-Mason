@@ -37,7 +37,7 @@ You don't write the files yourself. The skill asks one question at a time, makes
 
 Menus can change. The help pages for [single users](https://support.claude.com/en/articles/12512180-use-skills-in-claude) and [teams](https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization) are up to date.
 
-**Updating:** Download the new package and upload it the same way.
+**Updating:** Download the new package and upload it the same way. On a team account, an admin does this in the organization settings, so that everyone has the same version.
 
 ## First steps
 
@@ -59,8 +59,10 @@ You can stop after any file and continue later. You can also ask for a single fi
 
 There are two ways to get your organisation file:
 
-- **Let Claude fill it in and update the skill (recommended).** You name sources such as your company's website, and the skill works out the file with you, chapter by chapter. At the end it offers a new skill package that contains your organisation. Install it like the first one. From then on, every new project can simply take the file over, and in a team everyone can use it.
+- **Let Claude fill it in and update the skill (recommended).** You name sources such as your company's website, and the skill works out the file with you, chapter by chapter. At the end it offers a new skill package that contains your organisation. Install it like the first one. From then on, every new project can simply take the file over.
 - **Fill it in yourself.** Write `context_organization.md` on your own and add it to your project. The [example](gd-context-mason/profiles-org/example-bikes-en.md) shows what it looks like. The skill can check it for you.
+
+**In a team:** Anyone can create the organisation file, for example the admin, a manager or a colleague. An admin then has to update the skill in the organization settings with the new package. Only then is the same organisation file available to everyone.
 
 ### Projects with a coordinator
 
@@ -83,7 +85,7 @@ The skill comes with ready-made building blocks for your working style. You choo
 
 **Rules** come in six categories: Collaboration, Quality, Methods, Committee Documents, Language and Writing, and Tools.
 
-**Your own personas and rules:** If nothing fits, the skill develops them with you. As with your organisation, you can put them into a new skill package at the end and use them in every project.
+**Your own personas and rules:** If nothing fits, the skill develops them with you. As with your organisation, you can put them into a new skill package at the end and use them in every project. In a team, an admin has to update the skill with this package here too, so that everyone can use them.
 
 Do you have a persona or a rule that would help others too? Suggest it through the [issue forms](https://github.com/Iridas-N/GD.Context-Mason/issues/new/choose).
 
