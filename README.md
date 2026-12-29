@@ -27,6 +27,18 @@ The files are stored in your Claude project, so new chats can start from them.
 
 You don't write the files yourself. The skill asks one question at a time, makes proposals and shows you every section before it is saved. At the end it checks that the three files fit together.
 
+## Installation
+
+1. Download the package in your language. The language only decides which ready-made personas, rules and examples you get. Your files can be in any language.
+2. In Claude, turn on code execution and file creation under Settings > Capabilities.
+3. Open Plugins in the sidebar, click "Add", then "Upload plugin", and choose the downloaded file.
+
+**On a team account:** we recommend that an admin installs the skill under Organization settings > Plugins & skills and makes it available there. Everyone in the team can then use it. If the admin allows it, you can also install it yourself as described above, but then only your own account has it.
+
+Menus can change. The help pages for [single users](https://support.claude.com/en/articles/12512180-use-skills-in-claude) and [teams](https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization) are up to date.
+
+**Updating:** download the new package and upload it the same way.
+
 ## Documentation
 
 - [Architecture](ARCHITECTURE.md): how the skill is built and what each file is for
