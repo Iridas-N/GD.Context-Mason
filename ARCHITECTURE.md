@@ -2,7 +2,7 @@
 
 ## Overview
 
-GD.Context-Mason guides a user through creating, maintaining and reviewing the three files that give an AI its working context: `context_organization.md`, `context_project.md` and `working_style.md`. This document describes how the skill is built and what each file is for. It is based on version v5.2.2.
+GD.Context-Mason guides a user through creating, maintaining and reviewing the three files that give an AI its working context: `context_organization.md`, `context_project.md` and `working_style.md`. This document describes how the skill is built and what each file is for. It is based on version v5.2.3.
 
 The skill separates three kinds of files:
 

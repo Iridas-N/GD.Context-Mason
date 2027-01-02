@@ -101,4 +101,4 @@ GD.Context-Mason is licensed under the [Apache License 2.0](LICENSE). You may us
 
 The context files you create with the skill are yours. You may use and share them without the notice, even if they contain personas or rules from the skill.
 
-Copyright 2026 Steffen Eisenmann
+Copyright 2026 Iridas

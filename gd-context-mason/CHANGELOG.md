@@ -2,6 +2,11 @@
 
 All notable changes to this skill. Format: Keep a Changelog. Versions: Major.Minor.Patch.
 
+## [5.2.3] — 2027-01-02
+
+### Changed
+- The notice in the package now names Iridas as the author. The skill works as before.
+
 ## [5.2.2] — 2026-12-29
 
 ### Fixed
